@@ -10,7 +10,7 @@ import { Showcase } from './components/Showcase'
 import { Stats } from './components/Stats'
 import { Status } from './components/Status'
 import { Themes } from './components/Themes'
-import { modes, town, wardrobe } from './content'
+import { base, modes, town, wardrobe } from './content'
 import { initFeel } from './motion/feel'
 
 export function App() {
@@ -25,6 +25,7 @@ export function App() {
       <main id="main">
         <Hero />
         <Stats />
+        <Showcase id="base" tone="slate" title={base.title} lede={base.lede} shots={base.shots} />
         <DeepSurvivor />
         <Showcase id="modes" tone="clay" title={modes.title} lede={modes.lede} shots={modes.shots} />
         <Loop />

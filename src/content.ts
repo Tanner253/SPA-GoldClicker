@@ -23,6 +23,7 @@ export const socials = [
 export const nav = {
   name: 'Gold Clicker Mining',
   links: [
+    { id: 'base', label: 'Underground Base' },
     { id: 'deep-survivor', label: 'Deep Survivor' },
     { id: 'modes', label: 'Modes' },
     { id: 'wardrobe', label: 'Wardrobe' },
@@ -82,13 +83,27 @@ export const deep = {
   ] as Shot[],
 }
 
+export const base = {
+  title: 'Underground Base',
+  lede: 'New in 2.5.0. Dig out your own cavern, build it into a fortress, hold the monster waves and raid other miners.',
+  shots: [
+    { shot: 'base-start', title: 'It starts as a hole in the ground', text: 'Dig the rock out seam by seam, place your first buildings and get the Mint pressing Gold Bars.', alt: 'A brand new Underground Base: a small dug-out cavern with the Vault, a tower going up and the supply cart.', tag: 'New' },
+    { shot: 'base-raid', title: 'Scout a rival base', text: 'Find a match, look for the weak wall and pick where your crew goes in.', alt: 'The scout view of another player’s walled base, with crew cards along the bottom.' },
+    { shot: 'base-fight', title: 'Then raid it', text: 'Pickers, Sledgers, Haulers and Sappers pour in through the tunnels. Take the loot and the trophies.', alt: 'A raid in progress: crew attacking a walled base, with the loot and the clock at the top.' },
+    { shot: 'base-army', title: 'Train your crew', text: 'Seven kinds of crew, each with a job. Fill your army your way before every raid.', alt: 'The Army sheet, with crew kinds, counts and a Find a Match button.' },
+    { shot: 'base-guild', title: 'Guild mates send help', text: 'Ask at the Rally Post and your guild’s crew joins your next raid and defends your base.', alt: 'The Rally Post sheet, with donated crew and guild mates’ requests.' },
+  ] as Shot[],
+}
+
 export const modes = {
   title: 'More ways to play',
   lede: 'Your camp, your crew and your looks come with you into every mode.',
   shots: [
-    { shot: 'rush-gates', title: 'Crew Rush', text: 'Steer your crew through the best gates, grow the crowd and smash the boss rock at the end.', alt: 'Crew Rush: a crowd of miners heading for a row of gates marked x2 and /2.' },
-    { shot: 'rush-boss', title: 'Weekly Crew Rush board', text: 'Every run counts toward this week’s best. How far up can you get?', alt: 'Crew Rush: a huge crowd of miners charging a boss rock at the end of the tunnel.' },
-    { shot: 'dash-station', title: 'Minecart Dash', text: 'Ride the rails, jump the gaps and grab the gold. Our next game mode.', alt: 'The Mine Entrance in Town, with the Minecart Dash station by the tracks.', tag: 'Coming soon' },
+    { shot: 'rush-3d-gates', title: 'Crew Rush, now in 3D', text: 'Steer your crew through the best gates and grow the crowd. The run speeds up the further you go.', alt: 'Crew Rush in 3D: a crowd of miners running down a lava tunnel toward two gates.', tag: 'Rebuilt' },
+    { shot: 'rush-3d-boss', title: 'Smash the boss rock', text: 'Hit it with everyone you have left. Every run counts toward this week’s board.', alt: 'Crew Rush: the crew attacking a huge boss rock at the end of the tunnel.' },
+    { shot: 'dash-roof', title: 'Minecart Dash', text: 'Ride the rails, jump the gaps and run the train roofs for gold.', alt: 'Minecart Dash: a miner in a cart on a train roof lined with coins, in a frozen tunnel.' },
+    { shot: 'room-edit', title: 'Your own room', text: 'Furnish it, decorate it, play the jukebox and invite your friends over.', alt: 'A personal room being decorated, with furniture and decor to place along the bottom.', tag: 'New' },
+    { shot: 'boss-call', title: 'The World Boss', text: 'The Gold Golem drops into the Plaza. Everyone in Town fights him together.', alt: 'The Town with a World Boss banner at the top and a countdown to the fight.', tag: 'New' },
   ] as Shot[],
 }
 
@@ -116,7 +131,7 @@ export const town = {
 export const hero = {
   badge: 'Free mining game',
   title: 'Gold Clicker Mining',
-  lede: 'Merge miners. Smash rocks. Dive for gold. Now with Deep Survivor, Crew Rush and co-op with friends.',
+  lede: 'Merge miners. Smash rocks. Dive for gold. Now with the Underground Base: build it, defend it and raid other miners.',
   clipAlt: 'Real gameplay: miners merge on the camp board and a stronger miner pops out.',
 }
 
@@ -237,18 +252,18 @@ export const themes = {
 }
 
 export const status = {
-  version: 'Version 2.4.13',
+  version: 'Version 2.5.0',
   title: 'Rebuilt from the ground up, and growing fast',
   text: 'Gold Clicker Mining has been remade from scratch, with new gameplay, new art and a new server, and big updates keep landing.',
   newLabel: 'New lately',
   newItems: [
+    'The Underground Base: build, defend and raid other miners',
+    'Your own room to furnish and decorate',
+    'The World Boss, fought by everyone in the Plaza',
+    'Crew Rush rebuilt in 3D, and a new Minecart Dash camera',
+    'A Gold Bar for finishing a mode’s daily missions',
     'Deep Survivor, with co-op for 2 to 4 players',
-    'Crew Rush and its weekly board',
-    'A server in Europe for faster play',
-    'The new Wardrobe, with Body A and Body B',
-    'A painted Town map, pets to train, parties and chat',
-    'Over 100 new cosmetics, from hats to mounts',
   ],
   nextLabel: 'What we’re working on',
-  nextItems: ['Minecart Dash', 'More bosses and weapons for Deep Survivor', 'More looks for the Wardrobe'],
+  nextItems: ['More buildings, crew and sceneries for the Underground Base', 'More furniture sets for your room', 'More bosses and weapons for Deep Survivor'],
 }
